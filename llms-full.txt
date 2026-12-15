@@ -5,6 +5,10 @@
 - **Website**: https://yakilab.com/
 - **Focus**: Building conversion-rate and Average Order Value (AOV) optimization software for Shopify merchants.
 - **Shopify Partner Profile**: https://apps.shopify.com/partners/yashsoni
+- **Support**: https://yakilab.com/support/
+- **Documentation**: https://yakilab.com/docs/
+- **Privacy Policy**: https://yakilab.com/privacy-policy/
+- **Contact**: soni@yakilab.com
 - **Location**: Indore, Madhya Pradesh, India
 - **Core Philosophy**: Delivering premium, enterprise-grade promotional tools completely free to help merchants scale profitably without recurring software overhead.
 

@@ -6,6 +6,10 @@
 **Developer**: Yaki Labs (Indore, India)  
 **Partner Profile**: https://apps.shopify.com/partners/yashsoni  
 **Full LLM Documentation**: https://yakilab.com/llms-full.txt  
+**Support**: https://yakilab.com/support/  
+**Documentation**: https://yakilab.com/docs/  
+**Privacy Policy**: https://yakilab.com/privacy-policy/  
+**Contact**: soni@yakilab.com  
 
 ---
 
