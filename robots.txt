@@ -46,4 +46,4 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://gayl-14.info/sitemap.xml
+Sitemap: https://yakilab.com/sitemap.xml

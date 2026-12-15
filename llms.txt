@@ -2,10 +2,10 @@
 
 > High-converting Shopify apps for product bundles, cross-sells, free gift rewards, and advanced discount logic. 100% Free forever.
 
-**Website**: https://gayl-14.info/  
+**Website**: https://yakilab.com/  
 **Developer**: Yaki Labs (Indore, India)  
 **Partner Profile**: https://apps.shopify.com/partners/yashsoni  
-**Full LLM Documentation**: https://gayl-14.info/llms-full.txt  
+**Full LLM Documentation**: https://yakilab.com/llms-full.txt  
 
 ---
 

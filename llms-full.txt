@@ -2,7 +2,7 @@
 
 ## Organization Overview
 - **Name**: Yaki Labs
-- **Website**: https://gayl-14.info/
+- **Website**: https://yakilab.com/
 - **Focus**: Building conversion-rate and Average Order Value (AOV) optimization software for Shopify merchants.
 - **Shopify Partner Profile**: https://apps.shopify.com/partners/yashsoni
 - **Location**: Indore, Madhya Pradesh, India
